@@ -1,6 +1,6 @@
 # Policy Recommender — DSI490
 
-เว็บแอป Streamlit สำหรับแนะนำกรมธรรม์ประกันรถยนต์ Top-3 ด้วย XGBClassifier จาก `Model_9_FE_FS_v3`
+เว็บแอป Streamlit สำหรับแนะนำกรมธรรม์ประกันรถยนต์ Top-3 ด้วย XGBClassifier 
 
 ## โครงสร้างไฟล์
 
