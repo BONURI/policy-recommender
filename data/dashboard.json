@@ -1,0 +1,337 @@
+{
+ "raw_rows": 354140,
+ "clean_rows": 352338,
+ "n_customers": 184724,
+ "classes": [
+  "CC",
+  "COMP_E",
+  "COMP_N",
+  "TP",
+  "TPG"
+ ],
+ "class_dist": {
+  "CC": 204317,
+  "COMP_E": 90320,
+  "COMP_N": 16012,
+  "TP": 5701,
+  "TPG": 35988
+ },
+ "class_by_year": {
+  "2022": {
+   "CC": 39672,
+   "COMP_E": 15647,
+   "COMP_N": 3206,
+   "TP": 852,
+   "TPG": 7513
+  },
+  "2023": {
+   "CC": 68367,
+   "COMP_E": 29907,
+   "COMP_N": 6018,
+   "TP": 1870,
+   "TPG": 12102
+  },
+  "2024": {
+   "CC": 96278,
+   "COMP_E": 44766,
+   "COMP_N": 6788,
+   "TP": 2979,
+   "TPG": 16373
+  }
+ },
+ "options": {
+  "business_type": [
+   "NB",
+   "P"
+  ],
+  "fuel_type": [
+   "D",
+   "G"
+  ],
+  "vehicle_brand": [
+   "ABARTH",
+   "AIXAM",
+   "ALFA ROMEO",
+   "ASIA MOTORS",
+   "ASTON MARTIN",
+   "AUDI",
+   "AVIA",
+   "BENTLEY",
+   "BMW",
+   "CHEVROLET",
+   "CHRYSLER",
+   "CITROEN",
+   "DACIA",
+   "DAEWOO",
+   "DAF",
+   "DAIHATSU",
+   "DODGE",
+   "FERRARI",
+   "FIAT",
+   "FORD",
+   "GALLOPER",
+   "GMC",
+   "GME",
+   "GRECAV",
+   "HONDA",
+   "HUMMER",
+   "HURTAN",
+   "HYUNDAI",
+   "INFINITI",
+   "ISUZU",
+   "IVECO",
+   "JAGUAR",
+   "JEEP",
+   "KIA",
+   "LADA",
+   "LANCIA",
+   "LAND ROVER",
+   "LEXUS",
+   "MAHINDRA",
+   "MASERATI",
+   "MAZDA",
+   "MERCEDES",
+   "MG",
+   "MICROCAR",
+   "MINI",
+   "MITSUBISHI",
+   "NISSAN",
+   "OPEL",
+   "PEGASO",
+   "PEUGEOT",
+   "PIAGGIO",
+   "PORSCHE",
+   "RENAULT",
+   "ROVER",
+   "SAAB",
+   "SANTANA",
+   "SEAT",
+   "SIMCA",
+   "SKODA",
+   "SMART",
+   "SSANGYONG",
+   "SUBARU",
+   "SUZUKI",
+   "TATA",
+   "TOYOTA",
+   "VOLKSWAGEN",
+   "VOLVO"
+  ],
+  "municipality_type": [
+   "C",
+   "I",
+   "IS"
+  ],
+  "circulation_area": [
+   "R",
+   "U"
+  ],
+  "year": [
+   2022,
+   2023,
+   2024
+  ]
+ },
+ "ranges": {
+  "driver_age": {
+   "min": 18.0,
+   "max": 90.0,
+   "median": 48.0,
+   "p01": 27.0,
+   "p99": 75.0
+  },
+  "vehicle_age": {
+   "min": 0.0,
+   "max": 68.0,
+   "median": 25.0,
+   "p01": 4.0,
+   "p99": 51.0
+  },
+  "age_driving_licence": {
+   "min": 0.0,
+   "max": 80.0,
+   "median": 20.0,
+   "p01": 18.0,
+   "p99": 48.0
+  },
+  "vehicle_value": {
+   "min": 1630.125,
+   "max": 374034.20985,
+   "median": 24687.3375,
+   "p01": 10152.8532,
+   "p99": 71121.75
+  },
+  "seats": {
+   "min": 2.0,
+   "max": 9.0,
+   "median": 5.0,
+   "p01": 2.0,
+   "p99": 7.0
+  },
+  "power_to_weight_ratio": {
+   "min": 0.0,
+   "max": 64.81,
+   "median": 12.06,
+   "p01": 7.04,
+   "p99": 18.93
+  }
+ },
+ "metrics_reproduced": {
+  "70:30": {
+   "Hit@3": 0.9560435389126659,
+   "MRR": 0.782933182762842,
+   "NDCG@3": 0.8198128919753163
+  },
+  "80:20": {
+   "Hit@3": 0.9562954959053686,
+   "MRR": 0.7843524890051561,
+   "NDCG@3": 0.8209655231797138
+  }
+ },
+ "per_class_80": [
+  {
+   "Class": "CC",
+   "n": 40935,
+   "Hit@3": 1.0,
+   "MRR": 0.9555962705101583,
+   "NDCG@3": 0.967213765756341
+  },
+  {
+   "Class": "COMP_E",
+   "n": 17820,
+   "Hit@3": 0.9959595959595959,
+   "MRR": 0.6688711185933408,
+   "NDCG@3": 0.7534136738969229
+  },
+  {
+   "Class": "COMP_N",
+   "n": 3218,
+   "Hit@3": 0.5851460534493474,
+   "MRR": 0.3113424487259167,
+   "NDCG@3": 0.3039036810452375
+  },
+  {
+   "Class": "TP",
+   "n": 1131,
+   "Hit@3": 0.20424403183023873,
+   "MRR": 0.24432655467138223,
+   "NDCG@3": 0.10302716093217137
+  },
+  {
+   "Class": "TPG",
+   "n": 7232,
+   "Hit@3": 0.8939435840707964,
+   "MRR": 0.3945473820058997,
+   "NDCG@3": 0.5019659988483843
+  }
+ ],
+ "confusion_80": {
+  "CC": {
+   "CC": 37317,
+   "COMP_E": 3592,
+   "COMP_N": 6,
+   "TP": 1,
+   "TPG": 19
+  },
+  "COMP_E": {
+   "CC": 11469,
+   "COMP_E": 6329,
+   "COMP_N": 21,
+   "TP": 0,
+   "TPG": 1
+  },
+  "COMP_N": {
+   "CC": 1825,
+   "COMP_E": 1346,
+   "COMP_N": 47,
+   "TP": 0,
+   "TPG": 0
+  },
+  "TP": {
+   "CC": 1055,
+   "COMP_E": 62,
+   "COMP_N": 0,
+   "TP": 1,
+   "TPG": 13
+  },
+  "TPG": {
+   "CC": 6811,
+   "COMP_E": 403,
+   "COMP_N": 0,
+   "TP": 5,
+   "TPG": 13
+  }
+ },
+ "importance": {
+  "vehicle_brand": 0.64405,
+  "municipality_type": 0.05998,
+  "fuel_type": 0.05317,
+  "circulation_area": 0.04713,
+  "vehicle_value": 0.04598,
+  "year": 0.03053,
+  "value_per_seat": 0.02743,
+  "business_type": 0.02393,
+  "power_to_weight_ratio": 0.02097,
+  "seats": 0.01501,
+  "age_driving_licence": 0.00855,
+  "driver_age": 0.00814,
+  "licence_experience_ratio": 0.00767,
+  "vehicle_age": 0.00745
+ },
+ "comparison": [
+  [
+   "XGBClassifier",
+   0.8198,
+   0.821,
+   "0.8201 ± 0.0003"
+  ],
+  [
+   "LGBMRanker",
+   0.8187,
+   0.8196,
+   "0.8193 ± 0.0004"
+  ],
+  [
+   "Ensemble (rank average)",
+   0.8169,
+   0.818,
+   "0.8180 ± 0.0004"
+  ],
+  [
+   "XGBRanker",
+   0.8161,
+   0.8176,
+   "0.8168 ± 0.0006"
+  ],
+  [
+   "Random Forest",
+   0.8159,
+   0.8169,
+   "0.8156 ± 0.0004"
+  ],
+  [
+   "Factorization Machine",
+   0.8109,
+   0.8123,
+   "–"
+  ],
+  [
+   "Logistic Regression",
+   0.8082,
+   0.8091,
+   "0.8087 ± 0.0009"
+  ],
+  [
+   "Naive (class frequency)",
+   0.7921,
+   0.7933,
+   "0.7927 ± 0.0006"
+  ]
+ ],
+ "n_test_80": 70336,
+ "versions": {
+  "xgboost": "3.4.1",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.0.5"
+ }
+}
