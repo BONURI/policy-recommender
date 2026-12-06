@@ -44,4 +44,4 @@ python train_export.py "A detailed dataset of motor insurance policies with cove
 
 - **Why This Recommendation? (SHAP)** คำนวณด้วย TreeSHAP ที่มีใน XGBoost (`pred_contribs=True`) จาก XGBClassifier ตัวเดียวกับที่ใช้จัดอันดับ จึงไม่ต้องติดตั้งไลบรารีเพิ่ม ค่าเป็นผลต่อคะแนนดิบ (log-odds ก่อน softmax) ไม่ใช่ความน่าจะเป็น ฟีเจอร์ one-hot ถูกรวมกลับเป็นฟีเจอร์เดิม
 - **Customer Knowledge Graph** ดัดแปลงจากหน้า Apps Script ของทีม (`gas/Index.html`) แสดง Customer → Profile / Vehicle → ค่าที่กรอก คลิกโหนดหรือเส้นเพื่อดูรายละเอียด สร้างจากข้อมูลที่กรอกครั้งนั้นเท่านั้น ไม่บันทึกเก็บ
-- `age_driving_licence` ใช้ความหมาย "จำนวนปีที่ถือใบขับขี่" ตามที่ทีมตกลง
+- `age_driving_licence` ใช้ความหมาย "จำนวนปีที่ถือใบขับขี่" 
